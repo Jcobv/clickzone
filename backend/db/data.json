@@ -1,0 +1,123 @@
+{
+  "products": [
+    {
+      "_id": "40120792-c26c-436b-8fd7-cec416359d15",
+      "connectivity": "Wireless",
+      "mouseType": "Symmetrical",
+      "sensor": "PixArt PAW3395",
+      "name": "F1 Pro",
+      "brand": "ATK",
+      "color": "Black",
+      "price": 4350,
+      "weight": "49g",
+      "rating": 4.8,
+      "reviews": 128,
+      "badge": "ULTRALIGHT",
+      "image": "/images/atk-black.jpg",
+      "createdAt": "2026-11-27T20:23:18.250Z"
+    },
+    {
+      "_id": "a039f51f-3c2a-479e-8783-257ef28f127e",
+      "connectivity": "Wireless",
+      "mouseType": "Symmetrical",
+      "sensor": "PixArt PAW3395",
+      "name": "X2V2",
+      "brand": "Pulsar",
+      "color": "White",
+      "price": 6300,
+      "weight": "53g",
+      "rating": 4.9,
+      "reviews": 246,
+      "badge": "BEST SELLER",
+      "image": "/images/pulsar-white.jpg",
+      "createdAt": "2026-11-27T20:23:18.250Z"
+    },
+    {
+      "_id": "b6880916-155c-4f85-b502-e15f957a0dee",
+      "connectivity": "Wireless",
+      "mouseType": "Symmetrical",
+      "sensor": "HERO 2",
+      "name": "G PRO X SUPERLIGHT 2",
+      "brand": "Logitech",
+      "color": "Black",
+      "price": 10000,
+      "weight": "60g",
+      "rating": 4.9,
+      "reviews": 382,
+      "badge": "PRO CHOICE",
+      "image": "/images/logitech-black.jpg",
+      "createdAt": "2026-11-27T20:23:18.250Z"
+    },
+    {
+      "_id": "30cbacc3-d63b-4fc0-a7b9-52794898bd68",
+      "connectivity": "Wireless",
+      "mouseType": "Symmetrical",
+      "sensor": "PixArt PAW3395",
+      "name": "F1 Pro",
+      "brand": "ATK",
+      "color": "White",
+      "price": 4399,
+      "weight": "49g",
+      "rating": 4.8,
+      "reviews": 128,
+      "badge": "ULTRALIGHT",
+      "image": "/images/atk-white.jpg",
+      "createdAt": "2026-11-27T20:23:18.250Z"
+    },
+    {
+      "_id": "fc65982f-5d39-411c-a1f2-f2572a244eb8",
+      "connectivity": "Wireless",
+      "mouseType": "Symmetrical",
+      "sensor": "PixArt PAW3395",
+      "name": "X2V2",
+      "brand": "Pulsar",
+      "color": "Black",
+      "price": 6300,
+      "weight": "53g",
+      "rating": 4.9,
+      "reviews": 246,
+      "badge": "BEST SELLER",
+      "image": "/images/pulsar-black.jpg",
+      "createdAt": "2026-11-27T20:23:18.250Z"
+    },
+    {
+      "_id": "3babb5f9-fe09-4333-8f83-561121f70ff6",
+      "connectivity": "Wireless",
+      "mouseType": "Symmetrical",
+      "sensor": "HERO 2",
+      "name": "G PRO X SUPERLIGHT 2",
+      "brand": "Logitech",
+      "color": "White",
+      "price": 10000,
+      "weight": "60g",
+      "rating": 4.9,
+      "reviews": 382,
+      "badge": "PRO CHOICE",
+      "image": "/images/logitech-white.jpg",
+      "createdAt": "2026-11-27T20:23:18.250Z"
+    }
+  ],
+  "users": [
+    {
+      "_id": "8ace0115-c425-4e9e-a019-7488078dce3a",
+      "name": "Admin",
+      "email": "admin@clickzone.com",
+      "password": "$2b$10$gQrWm3Ycshd3R3ujx7/TPebF040V6feNGLzv/dLuGiUbnVuj1uQay",
+      "role": "admin"
+    },
+    {
+      "_id": "21bc23e2-0c5a-4645-9de9-596504cccc13",
+      "name": "Ron",
+      "email": "ron@gmail.com",
+      "password": "$2b$10$X2cavJQohowO0Dh02SUwSeHRKRnGf.XCSfbBbr3IOtrDlMPQbyd1.",
+      "role": "user"
+    },
+    {
+      "_id": "ad8c137a-33de-465d-968e-e70e589cc96b",
+      "name": "Ron",
+      "email": "ron1@gmail.com",
+      "password": "$2b$10$m479FvnKqJ3lSfHZPur.teY6NXkDpSxycxwUti25J94X24vsxW5a2",
+      "role": "user"
+    }
+  ]
+}
