@@ -1,5 +1,8 @@
-const { randomUUID } = require("crypto");
-const { load, save } = require("./db/jsonDb");
+require("dotenv").config();
+const mongoose = require("mongoose");
+const bcrypt = require("bcryptjs");
+const Product = require("./models/Product");
+const User = require("./models/User");
 
 
 const base = {
@@ -17,11 +20,18 @@ const products = [
   { ...base, name: "G PRO X SUPERLIGHT 2", brand: "Logitech", color: "White", price: 10000, weight: "60g", sensor: "HERO 2", rating: 4.9, reviews: 382, badge: "PRO CHOICE", image: "/images/logitech-white.jpg" },
 ];
 
-const data = load();
-data.products = products.map((p) => ({
-  _id: randomUUID(),
-  ...p,
-  createdAt: new Date(),
-}));
-save(data);
-console.log("Seeded 6 products");
+const seed = async () => {
+  await mongoose.connect(process.env.MONGO_URI);
+  await Product.deleteMany();
+  await Product.insertMany(products);
+  await User.deleteMany();
+  const password = await bcrypt.hash("123456", 10);
+  await User.insertMany([
+    { name: "Admin", email: "admin@clickzone.com", password, role: "admin" },
+    { name: "Ron", email: "ron@gmail.com", password, role: "user" },
+  ]);
+  console.log("Seeded 6 products and 2 users");
+  process.exit();
+};
+
+seed();

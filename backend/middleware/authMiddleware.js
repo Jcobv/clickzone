@@ -1,7 +1,7 @@
 const jwt = require("jsonwebtoken");
-const { load } = require("../db/jsonDb");
+const User = require("../models/User");
 
-module.exports = (req, res, next) => {
+module.exports = async (req, res, next) => {
   const header = req.headers.authorization;
 
   if (!header || !header.startsWith("Bearer ")) {
@@ -11,10 +11,9 @@ module.exports = (req, res, next) => {
   try {
     const token = header.split(" ")[1];
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
-    const user = load().users.find((u) => u._id === decoded.id);
+    const user = await User.findById(decoded.id).select("-password");
     if (!user) return res.status(401).json({ message: "User not found" });
-    const { password, ...safeUser } = user;
-    req.user = safeUser;
+    req.user = user;
     next();
   } catch (err) {
     res.status(401).json({ message: "Invalid or expired token" });
